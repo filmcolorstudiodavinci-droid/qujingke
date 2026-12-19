@@ -1,4 +1,4 @@
-const CACHE = 'frame-practice-v60';
+const CACHE = 'frame-practice-v61';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './brand-logo.webp',

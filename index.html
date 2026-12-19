@@ -3242,6 +3242,7 @@ var MG_INFO=[
         recState='idle';
         recordButton.setAttribute('aria-pressed','false');
         recordButton.textContent='重新保存到照片';recordButton.disabled=false;
+        cameraButton.disabled=false;cameraButton.textContent='关闭相机';
         recordStatus.textContent='保存已取消，视频还在：点「重新保存到照片」可再存一次，或点「关闭相机」放弃本次视频。';
         return;
       }
